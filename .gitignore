@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+smoke_in.png
+smoke_out.png
+predicted.png
